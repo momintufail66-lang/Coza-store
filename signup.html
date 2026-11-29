@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Sign Up | CozaStore</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="vendor/bootstrap/css/bootstrap.min.css">
+	<link rel="stylesheet" type="text/css" href="fonts/font-awesome-4.7.0/css/font-awesome.min.css">
+	<link rel="stylesheet" type="text/css" href="fonts/iconic/css/material-design-iconic-font.min.css">
+	<link rel="stylesheet" type="text/css" href="css/util.css">
+	<link rel="stylesheet" type="text/css" href="css/main.css">
+	<link rel="stylesheet" type="text/css" href="css/store.css?v=20261129-38">
+</head>
+<body>
+	<main class="coza-auth-page">
+	<a class="coza-auth-back" href="index.html" aria-label="Back to store" title="Back to store">
+		<i class="fa fa-arrow-left" aria-hidden="true"></i>
+	</a>
+		<a class="coza-auth-brand" href="index.html">COZA STORE</a>
+		<section class="coza-auth-card" aria-labelledby="signup-title">
+			<i class="fa fa-user-o coza-auth-mark" aria-hidden="true"></i>
+			<h1 id="signup-title">User Signup</h1>
+			<form class="coza-auth-form" data-auth-form="signup" autocomplete="off">
+				<div class="coza-auth-field">
+					<i class="fa fa-user-o" aria-hidden="true"></i>
+					<label class="coza-auth-label" for="signup-name">Full name</label>
+					<input id="signup-name" name="name" type="text" placeholder="Full name" autocomplete="off" value="" required>
+				</div>
+				<div class="coza-auth-field">
+					<i class="fa fa-envelope-o" aria-hidden="true"></i>
+					<label class="coza-auth-label" for="signup-email">Email address</label>
+					<input id="signup-email" name="email" type="email" placeholder="Email ID" autocomplete="off" value="" required>
+				</div>
+				<div class="coza-auth-field">
+					<i class="fa fa-lock" aria-hidden="true"></i>
+					<label class="coza-auth-label" for="signup-password">Password</label>
+					<input id="signup-password" name="password" type="password" placeholder="Password" autocomplete="off" value="" minlength="8" required>
+				</div>
+				<div class="coza-auth-field">
+					<i class="fa fa-lock" aria-hidden="true"></i>
+					<label class="coza-auth-label" for="signup-confirm-password">Confirm password</label>
+					<input id="signup-confirm-password" name="confirmPassword" type="password" placeholder="Confirm password" autocomplete="off" value="" minlength="8" required>
+				</div>
+				<button type="submit">Sign Up</button>
+				<p class="coza-auth-message" data-auth-message role="status" aria-live="polite"></p>
+			</form>
+			<p class="coza-auth-foot">Already have an account? <a href="login.html">Log in</a></p>
+			<p class="coza-auth-note">Demo accounts are saved in this browser only. This is not secure for real accounts.</p>
+		</section>
+	</main>
+	<script src="js/store.js?v=20261129-6"></script>
+</body>
+</html>
